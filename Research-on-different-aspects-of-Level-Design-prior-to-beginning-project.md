@@ -1,5 +1,3 @@
-# Research on different aspects of Level Design prior to beginning project
-
 ## Assassins creed syndicate - A dive into how the environment shapes gameplay
 
 World and environmental interaction is a large part of level design, being able to make contact with the level and have it react to the player or have a meaningful response is important. It helps the games world feel more like something that can actually be affected and used than a static slate. One game series that does this particularly well is the assassin's creed series, especially earlier entries in the franchise like Syndicate.  
