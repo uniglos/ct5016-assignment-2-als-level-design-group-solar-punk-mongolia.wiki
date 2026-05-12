@@ -10,4 +10,4 @@ When getting closer the player can see enemies over the banister and get a clear
 
 <img width="2091" height="778" alt="Screenshot 2026-05-12 011559" src="https://github.com/user-attachments/assets/0faf487f-1ef4-4457-87ab-5974069ca13f" />
 
-If the player 
+The room on the right leads to a boarded up door which is the exit the player will need to take in order to progress, however to get it open the player needs to find gun
