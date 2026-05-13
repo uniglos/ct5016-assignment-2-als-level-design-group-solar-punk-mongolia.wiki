@@ -18,3 +18,6 @@ Initially, I wanted the level to be set in an illegal coal mine which is run by 
 While researching mining operations, I discovered something called a bucket wheel excavator, which are commonly used for mining specifically for coal, which fits with our narrative of the mafia using older fuel options as a result of the 'Solarists' prohibiting and regulating their usage of energy. I felt as though the excavator would make for a really good focal point in the level, and would also be an interesting structure to ascend and traverse through.  
 <img width="1280" height="720" alt="Slide6" src="https://github.com/user-attachments/assets/8cb1415d-e0c7-4022-bf89-4901a104a1c0" />
 <img width="1280" height="720" alt="Slide7" src="https://github.com/user-attachments/assets/8138ef13-1e1b-4f95-9592-32685c76b583" />
+
+# Initial Level Concept  
+Following all of our research into Mongolia and the solar-punk aesthetic, and also our initial ideas generation stage, I settled on an idea for the first level. 
