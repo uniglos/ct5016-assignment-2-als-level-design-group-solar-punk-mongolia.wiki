@@ -11,7 +11,6 @@ For the level, I wanted the excavator to appear as a giant focal point so that t
 
 
 # Side View of Excavator
-## Justification of Design Choices
 <img width="1194" height="935" alt="image" src="https://github.com/user-attachments/assets/2d2c8982-53d8-4385-946b-53d42826d6d5" />
 
 
