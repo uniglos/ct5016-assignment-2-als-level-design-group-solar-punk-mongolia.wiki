@@ -37,7 +37,10 @@ I asked people whether they thought there were enough enemies, just under half s
 <img width="927" height="663" alt="image" src="https://github.com/user-attachments/assets/014edffd-e803-4922-91a9-88593ae083da" />
 
 ## Comments about Enemies
+For the most part, people think that there aren't enough enemies and the placement of them is quite sparce, making the level too easy to pass through without even encountering any enemies.
 <img width="921" height="369" alt="image" src="https://github.com/user-attachments/assets/37c23f21-05f6-4671-afd4-7ea463108179" />
+
+# Additional Comments
 <img width="1000" height="562" alt="image" src="https://github.com/user-attachments/assets/88448b12-eab0-4818-acde-87bbcefecdc1" />  
 
 
