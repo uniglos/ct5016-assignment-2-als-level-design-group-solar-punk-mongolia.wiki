@@ -4,7 +4,7 @@ I started off by looking into the solar-punk aesthetic, to see the different kin
 <img width="1280" height="720" alt="Slide2" src="https://github.com/user-attachments/assets/a2bf23aa-98b5-4fa1-b39b-f2743400bafc" />
 # Mongolian Armour
 For the player character, I also gathered some reference images of 
-<img width="1280" height="720" alt="Slide4" src="https://github.com/user-attachments/assets/2522ec91-d4f2-4a4d-8b18-716908fc8381" />
+<img width="1280" height="720" alt="Slide4" src="https://github.com/user-attachments/assets/8a2eeb2a-ac52-4bf0-8196-16e2513c98c0" />
 <img width="1280" height="720" alt="Slide3" src="https://github.com/user-attachments/assets/97251315-82bc-4ef7-b43d-091362912e0d" />
 <img width="1280" height="720" alt="Slide5" src="https://github.com/user-attachments/assets/9b860d96-ed09-40f5-915d-155ef1aacb8f" />
 <img width="1280" height="720" alt="Slide6" src="https://github.com/user-attachments/assets/8cb1415d-e0c7-4022-bf89-4901a104a1c0" />
