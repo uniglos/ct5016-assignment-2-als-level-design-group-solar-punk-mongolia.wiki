@@ -7,8 +7,12 @@
 
 <img width="931" height="393" alt="image" src="https://github.com/user-attachments/assets/b70f0ff0-671c-41d1-a2a4-e83247c1c312" />
 <img width="922" height="323" alt="image" src="https://github.com/user-attachments/assets/c9d06765-3353-414a-87be-d369bd871516" />
-<img width="1332" height="573" alt="image" src="https://github.com/user-attachments/assets/8865112d-76f2-4e9d-9760-44522407d465" />
-<img width="926" height="325" alt="image" src="https://github.com/user-attachments/assets/a085c93e-fdf7-41ac-aec0-a8f05c8214cc" />
+<img width="1332" height="573" alt="image" src="https://github.com/user-attachments/assets/8865112d-76f2-4e9d-9760-44522407d465" />  
+
+# Theme and Setting
+I asked whether people thought the theme of the level was apparent from the structures and features of the level, and everyone agreed.
+<img width="926" height="325" alt="image" src="https://github.com/user-attachments/assets/a085c93e-fdf7-41ac-aec0-a8f05c8214cc" />  
+People seemed to really like the theming of the level, which is shown by these positive responses.
 <img width="1110" height="255" alt="image" src="https://github.com/user-attachments/assets/232ed7d2-00cb-48b5-8f64-d9133976952d" />
 <img width="931" height="297" alt="image" src="https://github.com/user-attachments/assets/2fc1d6dd-dc09-44ef-8bc6-e207f9c83567" />
 <img width="927" height="663" alt="image" src="https://github.com/user-attachments/assets/014edffd-e803-4922-91a9-88593ae083da" />
