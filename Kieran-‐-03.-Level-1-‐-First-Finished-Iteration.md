@@ -1,8 +1,12 @@
+# Spawn area
+This is the area that the player spawns, there is an enemy in the car barrier hut. The truck also has a hidden volume for the player to use to hide from enemies. Currently the bow and arrow has not been implemented, so the player starts with a pistol.
+<img width="1000" height="600" alt="ScreenShot00000" src="https://github.com/user-attachments/assets/fb923768-abcf-413a-aba9-b89780faf3a1" />  
 
-
-<img width="1000" height="600" alt="ScreenShot00000" src="https://github.com/user-attachments/assets/fb923768-abcf-413a-aba9-b89780faf3a1" />
+# This is the first smaller excavator that the player must pass through, there are two enemies in the digger, and there is one on top, alongside an assault rifle pick-up.
 <img width="1000" height="600" alt="ScreenShot00001" src="https://github.com/user-attachments/assets/8603bda1-82a9-4a90-ab39-5e6e4da02822" />
-<img width="1000" height="600" alt="ScreenShot00002" src="https://github.com/user-attachments/assets/b558a20f-ffee-4219-9aed-234f0d406855" />
+<img width="1000" height="600" alt="ScreenShot00002" src="https://github.com/user-attachments/assets/b558a20f-ffee-4219-9aed-234f0d406855" />  
+
+# 
 <img width="1000" height="600" alt="ScreenShot00003" src="https://github.com/user-attachments/assets/8bac765f-4bef-43c3-97d0-0684830b2f8b" />
 <img width="1000" height="600" alt="ScreenShot00004" src="https://github.com/user-attachments/assets/1f1c013f-4869-4006-9700-eb9946b380dc" />
 <img width="1000" height="600" alt="ScreenShot00005" src="https://github.com/user-attachments/assets/ae195094-1edc-4b5d-9b3b-efb95d7edf2a" />
