@@ -22,7 +22,7 @@ To help build suspense even more, I wanted a small section on the outside of the
 <img width="726" height="587" alt="image" src="https://github.com/user-attachments/assets/33078630-885b-42ee-a8d2-95b79973ba98" />
 
 ## Justification of Design Choices
-For the control room, I took inspiration from the final level of The Last of Us, I specifically wanted a section with windows for the player to climb through so they could take different paths and avoid enemies if they wished
+For the control room, I took inspiration from the final level of The Last of Us, this level involves the player sneaking through a building filled with guards, the point of this is that there are too many guards for the player to be able to take on in combat so the level is designed in a way to encourage/necessitate a stealthier approach. There are parts of this level where the player is able to climb through windows to go around groups of enemies. I wanted something similar for this room, which is why I added windows in some of the walls. When the player first enters the control room they should see the enemy through the window, which allows them to quickly pick this enemy off with the bow and arrow. I put two enemies around the first corner to encourage the player through the window to avoid them, as they only have the bow and arrow which is a slow firing weapon, meaning they would struggle more in an encounter against two enemies.
 
 ## Justification of Design Choices
 
