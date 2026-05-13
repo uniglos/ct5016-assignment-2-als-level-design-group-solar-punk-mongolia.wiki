@@ -83,5 +83,5 @@ When the player is able to get through the gate, they will pass through more pas
 * Sizing for certain rooms need to be improved as they are overtly tight.
 * Problems with stealth takedowns being highly sensitive.
 * Enemies need to be set to patrol paths.
-* The sewer area needs to be finished and gate and control panel needs to be blueprinted.
+* The sewer area needs to be finished and gate and control panel needs to be blueprinted, for the purposes of the first playtest, the gate opens on an repeating timer.
 * The plan for sewer area is to have the gate open after a certain amount of time whilst enemies infiltrate the room. The room needs to be altered to fit a combat area more effectively so that the player has more cover to fight from, and so that the player is given warning of the upcoming fight by the way the room is designed.
