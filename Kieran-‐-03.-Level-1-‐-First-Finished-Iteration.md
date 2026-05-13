@@ -21,7 +21,7 @@ This is the control room, the player can use the walls and windows as cover to s
 <img width="1000" height="600" alt="ScreenShot00007" src="https://github.com/user-attachments/assets/34eca8e0-df0c-408e-9523-188dee713f7e" />  
 
 ## Top Section
-After the control room is the stairs up to the top of the excavator. There is an enemy at the top of the stairs before the narrow walkway. The player must walk across the bridge to the end, and then go up the stairs on the right to reach the end of the level.
+After the control room is the stairs up to the top of the excavator. There is an enemy at the top of the stairs before the narrow walkway. The player must walk across the bridge to the end, and then go up the stairs on the right to reach the end of the level.  
 <img width="1000" height="600" alt="ScreenShot00008" src="https://github.com/user-attachments/assets/29f1e8fa-1ae1-464f-8117-5c35a245a7e5" />
 <img width="1000" height="600" alt="ScreenShot00009" src="https://github.com/user-attachments/assets/1760f659-f8b5-4de9-b4ee-f476f4802efe" />
 <img width="1000" height="600" alt="ScreenShot00010" src="https://github.com/user-attachments/assets/e5f49729-5e06-4aba-b5af-ea3f8c6b4c34" />
