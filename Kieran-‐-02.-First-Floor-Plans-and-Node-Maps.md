@@ -8,7 +8,7 @@ For the level, I wanted the excavator to appear as a giant focal point so that t
 # Side View of Excavator
 <img width="1194" height="935" alt="image" src="https://github.com/user-attachments/assets/2d2c8982-53d8-4385-946b-53d42826d6d5" />
 
-##Justification of Design Choices
+## Justification of Design Choices
 
 
 # Top Down of First Layer
@@ -20,6 +20,9 @@ To help build suspense even more, I wanted a small section on the outside of the
 
 # Top Down of Control Room
 <img width="1198" height="769" alt="image" src="https://github.com/user-attachments/assets/6525259a-5a38-4110-aa5c-04e99c9638ff" />
+
+## Justification of Design Choices
+
 
 # Top Down of Top Section
 <img width="923" height="1114" alt="image" src="https://github.com/user-attachments/assets/99ee523e-7bb8-4352-a148-0ae0d6bf7840" />
