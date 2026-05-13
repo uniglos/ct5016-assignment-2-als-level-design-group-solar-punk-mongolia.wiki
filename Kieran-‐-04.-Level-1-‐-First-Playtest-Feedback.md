@@ -3,12 +3,19 @@
 * Place more enemies in the starting area to make it more interesting.
 * Fix issues with vaulting (rails teleporting people out of the map, windows can't be vaulted through).
 * Add more enclosed areas, to make the game feel more stealth oriented.
+* Make the end of the level clearer.
 * Add more enemies in the level in general.
 
 # Overall Rating
 I asked people to rate their enjoyment of the level out of 10, and got a 6.25 average score.  
-<img width="931" height="393" alt="image" src="https://github.com/user-attachments/assets/b70f0ff0-671c-41d1-a2a4-e83247c1c312" />
+<img width="931" height="393" alt="image" src="https://github.com/user-attachments/assets/b70f0ff0-671c-41d1-a2a4-e83247c1c312" />  
+
+# Pacing Rating
+I asked people whether the pacing of the level fit with the stealth theme that I was going for, just over half agreed that it did.
 <img width="922" height="323" alt="image" src="https://github.com/user-attachments/assets/c9d06765-3353-414a-87be-d369bd871516" />
+
+# Comments about the Pacing
+Many people had a similar issue with the direction of the level, as they weren't sure where to go, and where the level actually ended.
 <img width="1332" height="573" alt="image" src="https://github.com/user-attachments/assets/8865112d-76f2-4e9d-9760-44522407d465" />  
 
 # Theme and Setting
