@@ -1,5 +1,7 @@
 # Level Node Map
 <img width="1198" height="1158" alt="image" src="https://github.com/user-attachments/assets/f411e6c9-5229-4e88-95ee-4963cd915d7e" />
+## Justification of Design
+For the level, I wanted the excavator to appear as a giant focal point so that the player would get a really good sense of the scale of it. Therefore, a run-up to the excavator was needed, as if the player started the level already on the excavator, they wouldn't get a good gauge for the size of it, until they made it to the top.
 
 # Side View of Excavator
 <img width="1194" height="935" alt="image" src="https://github.com/user-attachments/assets/2d2c8982-53d8-4385-946b-53d42826d6d5" />
