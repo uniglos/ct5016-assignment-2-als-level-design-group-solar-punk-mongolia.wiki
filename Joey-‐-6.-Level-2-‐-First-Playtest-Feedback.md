@@ -18,3 +18,7 @@ The design of the gameplay was polarising, specifically when it came to the enem
 
 Other mentioned problems include being able to drop out of the map in the sewer area, the control room in the sewer being inaccessible and a lack of ammo for the pistol.
 
+## Improvements to be made
+
+One of the major improvements would be to introduce patrol paths for the enemies, doing this would address other problems as well, being the empty areas and the rooms with multiple enemies that participants found challenging. As enemies in rooms where there are multiple could move during their patrols into rooms without them, giving the player the ability to take advantage of the momentary separation of the enemies. Doing this would also help to encourage the stealth aspects of the level by making the level more dynamic, the enemies can search for and attack the player as well as look for cover in combat. This change drastically affects the gameplay and the way that this puts the player on more of a backfoot in combat whilst giving them more options in stealth.
+
