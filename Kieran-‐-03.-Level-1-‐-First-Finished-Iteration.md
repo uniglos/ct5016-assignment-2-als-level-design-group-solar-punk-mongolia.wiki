@@ -8,7 +8,7 @@ This is the first smaller excavator that the player must pass through, there are
 <img width="1000" height="600" alt="ScreenShot00002" src="https://github.com/user-attachments/assets/b558a20f-ffee-4219-9aed-234f0d406855" />  
 
 # Large Excavator
-<img width="1000" height="600" alt="ScreenShot00003" src="https://github.com/user-attachments/assets/8bac765f-4bef-43c3-97d0-0684830b2f8b" />
+<img width="1000" height="600" alt="ScreenShot00003" src="https://github.com/user-attachments/assets/8bac765f-4bef-43c3-97d0-0684830b2f8b" />  
 ## First Layer
 This is the first layer of the excavator, the suspended platforms go around the centre of the excavator. The bridge from the front side to the back is broken, making the players walk on the centre part. There is an alternative route on the left tread, which brings the player past the control room.
 <img width="1000" height="600" alt="ScreenShot00004" src="https://github.com/user-attachments/assets/1f1c013f-4869-4006-9700-eb9946b380dc" />
