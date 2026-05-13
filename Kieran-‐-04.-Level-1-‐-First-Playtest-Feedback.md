@@ -1,3 +1,10 @@
+# Changes to Consider
+* Change layout so that players can't just skip the first digger.
+* Place more enemies in the starting area to make it more interesting.
+* Fix issues with vaulting (rails teleporting people out of the map, windows can't be vaulted through).
+* Add more enclosed areas, to make the game feel more stealth oriented.
+* Add more enemies in the level in general.
+
 <img width="931" height="393" alt="image" src="https://github.com/user-attachments/assets/b70f0ff0-671c-41d1-a2a4-e83247c1c312" />
 <img width="922" height="323" alt="image" src="https://github.com/user-attachments/assets/c9d06765-3353-414a-87be-d369bd871516" />
 <img width="1332" height="573" alt="image" src="https://github.com/user-attachments/assets/8865112d-76f2-4e9d-9760-44522407d465" />
@@ -8,10 +15,5 @@
 <img width="921" height="369" alt="image" src="https://github.com/user-attachments/assets/37c23f21-05f6-4671-afd4-7ea463108179" />
 <img width="1000" height="562" alt="image" src="https://github.com/user-attachments/assets/88448b12-eab0-4818-acde-87bbcefecdc1" />  
 
-# Changes to Consider
-* Change layout so that players can't just skip the first digger.
-* Place more enemies in the starting area to make it more interesting.
-* Fix issues with vaulting (rails teleporting people out of the map, windows can't be vaulted through).
-* Add more enclosed areas, to make the game feel more stealth oriented.
-* Add more enemies in the level in general.
+
 
