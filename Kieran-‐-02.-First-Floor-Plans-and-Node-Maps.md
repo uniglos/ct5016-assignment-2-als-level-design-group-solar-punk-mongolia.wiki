@@ -1,3 +1,7 @@
+# Tension Graph
+<img width="1084" height="578" alt="image" src="https://github.com/user-attachments/assets/d7e364e8-c604-410a-bf61-44cf4560bfc2" />
+
+
 # Level Node Map
 ## Justification of Design Choices
 For the level, I wanted the excavator to appear as a giant focal point so that the player would get a really good sense of the scale of it. Therefore, a run-up to the excavator was needed, as if the player started the level already on the excavator, they wouldn't get a good gauge for the size of it, until they made it to the top.
