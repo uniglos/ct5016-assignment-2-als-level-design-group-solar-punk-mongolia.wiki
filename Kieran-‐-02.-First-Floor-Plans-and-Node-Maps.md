@@ -23,4 +23,6 @@ I wanted something similar for this room, which is why I added windows in some o
 
 
 # Top Down of Top Section
+## Justification of Design Choices
+For the climax of the level, I wanted the suspense to be at its highest, therefore I have this part of the level set at the very top of the excavator, on a long-narrow walkway that stretches out to the wheel part of the excavator. There is also an enemy on this section for the player to worry about.
 <img width="923" height="1114" alt="image" src="https://github.com/user-attachments/assets/99ee523e-7bb8-4352-a148-0ae0d6bf7840" />
