@@ -1,4 +1,5 @@
-M
+# Solar-punk Aesthetic
+I started off by looking into the solar-punk aesthetic, to see the different kinds of styles and applications, I looked at the aesthetic as a whole and also looked at examples of the aesthetic that are present in media such as film, games and tv shows.
 <img width="1280" height="720" alt="Slide1" src="https://github.com/user-attachments/assets/eedc9f02-220e-4c92-b283-5e2a0b82864a" />
 <img width="1280" height="720" alt="Slide2" src="https://github.com/user-attachments/assets/a2bf23aa-98b5-4fa1-b39b-f2743400bafc" />
 <img width="1280" height="720" alt="Slide3" src="https://github.com/user-attachments/assets/97251315-82bc-4ef7-b43d-091362912e0d" />
