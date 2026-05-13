@@ -1,4 +1,6 @@
 # Tension Graph
+## Justification
+For the level I wanted there to be rises and falls in the tension, so that the level stays interesting and also to put the player in a sense of unease during the calmer moments.
 <img width="1084" height="578" alt="image" src="https://github.com/user-attachments/assets/d7e364e8-c604-410a-bf61-44cf4560bfc2" />
 
 
