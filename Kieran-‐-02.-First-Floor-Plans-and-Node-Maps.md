@@ -19,7 +19,7 @@ To help build suspense even more, I wanted a small section on the outside of the
 
 
 # Top Down of Control Room
-<img width="759" height="583" alt="image" src="https://github.com/user-attachments/assets/0ab8a09a-c863-48bf-8f4d-50fd562dddfb" />
+<img width="726" height="587" alt="image" src="https://github.com/user-attachments/assets/33078630-885b-42ee-a8d2-95b79973ba98" />
 
 ## Justification of Design Choices
 For the control room, I took inspiration from the final level of The Last of Us, I specifically wanted a section with windows for the player to climb through so they could take different paths and avoid enemies if they wished
