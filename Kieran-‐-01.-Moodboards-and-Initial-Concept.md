@@ -9,7 +9,7 @@ For the weapons, I looked at some interpretations of a range of futuristic weapo
 <img width="1280" height="720" alt="Slide3" src="https://github.com/user-attachments/assets/97251315-82bc-4ef7-b43d-091362912e0d" />
 <img width="1280" height="720" alt="Slide8" src="https://github.com/user-attachments/assets/8de3bf0c-46c8-4795-b693-e9c72f0b9f5f" />
 # Mining Towns and Mines
-Initially, I wanted the level to be set in an illegal coal mine which is run by the mafia
+Initially, I wanted the level to be set in an illegal coal mine which is run by the mafia, for this I wanted the level to start off in a mining town and then move into the mine where the level would eventually conclude. I thought the supporting beams that are found in mines would make for really good leading lines which would subtly direct the player where to go.
 <img width="1280" height="720" alt="Slide5" src="https://github.com/user-attachments/assets/9b860d96-ed09-40f5-915d-155ef1aacb8f" />
 <img width="1280" height="720" alt="Slide6" src="https://github.com/user-attachments/assets/8cb1415d-e0c7-4022-bf89-4901a104a1c0" />
 <img width="1280" height="720" alt="Slide7" src="https://github.com/user-attachments/assets/8138ef13-1e1b-4f95-9592-32685c76b583" />
