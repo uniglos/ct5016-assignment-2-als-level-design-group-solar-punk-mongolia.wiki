@@ -2,10 +2,13 @@
 I started off by looking into the solar-punk aesthetic, to see the different kinds of styles and applications, I looked at the aesthetic as a whole and also looked at examples of the aesthetic that are present in media such as film, games and tv shows.
 <img width="1280" height="720" alt="Slide1" src="https://github.com/user-attachments/assets/eedc9f02-220e-4c92-b283-5e2a0b82864a" />
 <img width="1280" height="720" alt="Slide2" src="https://github.com/user-attachments/assets/a2bf23aa-98b5-4fa1-b39b-f2743400bafc" />
-# Mongolian Armour
-For the player character, I also gathered some reference images of 
+# Mongolian Armour and Weapons
+For the player character, I also gathered some reference images of traditional and ancient Mongolian armour, alongside some interpretations of futuristic versions of these armours.  
+For the weapons, I looked at some interpretations of a range of futuristic weapons such as guns, swords and also bows. I also looked at traditional Mongolian swords. For the level, I settled on including a bow and arrow for the main weapon.
 <img width="1280" height="720" alt="Slide4" src="https://github.com/user-attachments/assets/8a2eeb2a-ac52-4bf0-8196-16e2513c98c0" />
 <img width="1280" height="720" alt="Slide3" src="https://github.com/user-attachments/assets/97251315-82bc-4ef7-b43d-091362912e0d" />
+<img width="1280" height="720" alt="Slide8" src="https://github.com/user-attachments/assets/8de3bf0c-46c8-4795-b693-e9c72f0b9f5f" />
+
 <img width="1280" height="720" alt="Slide5" src="https://github.com/user-attachments/assets/9b860d96-ed09-40f5-915d-155ef1aacb8f" />
 <img width="1280" height="720" alt="Slide6" src="https://github.com/user-attachments/assets/8cb1415d-e0c7-4022-bf89-4901a104a1c0" />
 <img width="1280" height="720" alt="Slide7" src="https://github.com/user-attachments/assets/8138ef13-1e1b-4f95-9592-32685c76b583" />
