@@ -1,8 +1,9 @@
 # Level Node Map
 <img width="1198" height="1158" alt="image" src="https://github.com/user-attachments/assets/f411e6c9-5229-4e88-95ee-4963cd915d7e" />
 
-
+# Side View of Excavator
 <img width="1194" height="935" alt="image" src="https://github.com/user-attachments/assets/2d2c8982-53d8-4385-946b-53d42826d6d5" />
+
 
 <img width="1195" height="896" alt="image" src="https://github.com/user-attachments/assets/ad169774-eca6-4c31-99ca-6832602ab1d3" />
 
