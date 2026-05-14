@@ -10,13 +10,12 @@ This is the area where the player starts, following the opening cutscene. The pl
 This is the first main area of the level, the player cannot go around the warehouse due to the terrain, which forces them to go through. The way out of the warehouse is a large 'garage-style' door which is closed. The player has to first collect the key card which is located on top of the first truck, which they can get to using the stairs with wheels that are placed next to it. They must then head to the console by jumping to the next truck and then going onto the platforms to get into the room with the console. Interacting with the console after collecting the key card will open the door, if the player hasn't already found the key card, it will prompt them to go look for it.
 <img width="1000" height="600" alt="ScreenShot00001" src="https://github.com/user-attachments/assets/f3c408ad-70eb-4526-9bd2-e66e3408c405" />
 <img width="1000" height="600" alt="ScreenShot00002" src="https://github.com/user-attachments/assets/7e8b01ef-5a7e-4ffb-a45f-6474c80fd0d8" />
-
+<img width="1000" height="600" alt="ScreenShot00020" src="https://github.com/user-attachments/assets/a3b4dde2-5dbb-483c-a9a6-228fad82943a" />  
 
 
 # Outside Area
 <img width="1000" height="600" alt="ScreenShot00003" src="https://github.com/user-attachments/assets/d913d3b3-7b44-4a5a-a2ab-9dd64b73b444" />
 <img width="1000" height="600" alt="ScreenShot00004" src="https://github.com/user-attachments/assets/b2aff3b4-8675-41ab-bc7d-fa3b0cfb4afb" />  
-<img width="1000" height="600" alt="ScreenShot00020" src="https://github.com/user-attachments/assets/a3b4dde2-5dbb-483c-a9a6-228fad82943a" />  
 
 
 # Digger
