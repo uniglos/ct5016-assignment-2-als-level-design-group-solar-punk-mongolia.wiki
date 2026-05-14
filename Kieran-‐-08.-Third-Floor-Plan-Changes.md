@@ -14,10 +14,18 @@ I also had a few points of feedback suggesting that a puzzle would help the paci
 <img width="959" height="1006" alt="image" src="https://github.com/user-attachments/assets/c4dd6b41-ccbb-4110-a6ba-0407790ef345" />  
 
 
-# Excavator
+# Excavator Floor Plans
 ## Side View
 <img width="1151" height="877" alt="image" src="https://github.com/user-attachments/assets/a370070b-5638-47bd-982b-06efd51c1f52" />  
 
-## Floor Plan for Second Floor of Control Room
+## First Layer
+<img width="1025" height="822" alt="image" src="https://github.com/user-attachments/assets/fa795ea6-7436-4178-8c54-1846226e1d81" />  
+
+## First Floor Control Room
+<img width="869" height="700" alt="image" src="https://github.com/user-attachments/assets/7d414d8f-65ee-458e-9ef7-0ed45fea5845" />  
+
+## Second Floor of Control Room
 <img width="1085" height="903" alt="image" src="https://github.com/user-attachments/assets/3a370b08-ea2d-4cb8-91d7-667937a00396" />
 
+## Top Section
+<img width="926" height="1110" alt="image" src="https://github.com/user-attachments/assets/2a0dc270-5f96-48ef-ab9a-dfa60f5dd28a" />
