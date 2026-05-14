@@ -16,7 +16,9 @@ I also had a few points of feedback suggesting that a puzzle would help the paci
 
 # Excavator Floor Plans
 ## Justification of Changes
-With data and comments gathered from the playtest, I found out that people thought the excavator could do with a bit more to make it feel like the climax of the level. TO help this, I added a second floor to the control room with more enemies for the player to make their way past. For this floor, a lot of the walls are completely open, which allows the player to see how far up they have climbed already, the intent for this is to increase the tension and suspense at this part of the level, to better match the tension graph that I wanted the level to follow.
+With data and comments gathered from the playtest, I found out that people thought the excavator could do with a bit more to make it feel like the climax of the level. TO help this, I added a second floor to the control room with more enemies for the player to make their way past. For this floor, a lot of the walls are completely open, which allows the player to see how far up they have climbed already, the intent for this is to increase the tension and suspense at this part of the level, to better match the tension graph that I wanted the level to follow.  
+
+I also want to add a trigger at the end which will allow the player to start a cutscene of the excavator blowing up, as in both playtests, people had said they were not sure when the level actually ended and when it would transition to the start of Joey's level.
 ## Side View
 <img width="1151" height="877" alt="image" src="https://github.com/user-attachments/assets/a370070b-5638-47bd-982b-06efd51c1f52" />  
 
