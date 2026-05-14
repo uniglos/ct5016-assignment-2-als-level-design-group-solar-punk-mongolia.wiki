@@ -17,13 +17,16 @@ I asked people whether they thought that the addition of the bow helped with the
 <img width="927" height="315" alt="image" src="https://github.com/user-attachments/assets/4237aae1-54b0-4621-95b4-d0e86e68e51f" />  
 
 ## Comments About Bow and Arrow
-There were quite a few different comments about the bow:
+There were quite a few different comments about the bow, to summarise:
 * The fire rate was too fast.
 * The bow being instant kill was too overpowered.
 * Arrows could kill enemies even if they walked over them.
 * Arrows could bounce and kill multiple enemies in one go.
 * Arrows can just be spammed.
-<img width="1332" height="859" alt="image" src="https://github.com/user-attachments/assets/65f972b2-62fa-471e-93bb-ca1c57cd75af" />
+<img width="1332" height="859" alt="image" src="https://github.com/user-attachments/assets/65f972b2-62fa-471e-93bb-ca1c57cd75af" />  
+
+# Theming Rating
+I asked people to rate the overall theme of the level out of 5, it got a 4.35 rating
 <img width="915" height="285" alt="image" src="https://github.com/user-attachments/assets/67a4d86c-22d0-48b5-9977-a2f217f53d05" />
 <img width="922" height="316" alt="image" src="https://github.com/user-attachments/assets/c172a8aa-bc64-454e-99e6-8c4adc471047" />
 <img width="930" height="369" alt="image" src="https://github.com/user-attachments/assets/a4e5f1b8-70ef-481d-b539-9585cc3ea541" />
