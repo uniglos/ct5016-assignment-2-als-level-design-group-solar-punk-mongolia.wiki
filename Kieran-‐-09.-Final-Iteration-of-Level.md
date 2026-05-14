@@ -50,5 +50,5 @@ When the player goes round the wall, there are another two enemies here, with no
 This is the final section of the level. The player must make their way across the narrow walkway that stretches out to the wheel part of the excavator. There is an enemy that will walk back and forth across this walkway. At the end, there are some stairs which brings them on top of the 'tunnel' part, here there is another interactable console, similar to the one in the warehouse, this time, it prompts the player to plant a bomb. When interacted with, a cutscene of the excavator exploding will play, and the level will then transition to the next level.
 <img width="1000" height="600" alt="ScreenShot00015" src="https://github.com/user-attachments/assets/500e3c0f-bf67-4de3-8fb7-fe0dd556f12f" />
 <img width="1000" height="600" alt="ScreenShot00016" src="https://github.com/user-attachments/assets/1d0cd10b-a94d-4cf3-a4bc-d28111b803d3" />
-<img width="1000" height="600" alt="ScreenShot00017" src="https://github.com/user-attachments/assets/a2382251-bad4-4b09-8fa6-6a3478bf53c8" />
-<img width="1000" height="600" alt="ScreenShot00018" src="https://github.com/user-attachments/assets/9096da50-bf4b-4510-8603-a66e60d4b528" />
+<img width="1000" height="600" alt="ScreenShot00022" src="https://github.com/user-attachments/assets/ea24801f-03c0-4bf7-a555-7d7408abee59" />
+<img width="1000" height="600" alt="ScreenShot00023" src="https://github.com/user-attachments/assets/ccf5c1f7-8478-4854-b07c-f88b5072f217" />
