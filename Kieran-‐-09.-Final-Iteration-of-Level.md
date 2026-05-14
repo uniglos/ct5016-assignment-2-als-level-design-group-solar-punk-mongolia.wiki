@@ -3,7 +3,8 @@
 
 # Spawn Area
 This is the area where the player starts, following the opening cutscene. The player spawns with the bow and arrow, and there are two enemies placed here, so that the player can get used to using the bow and arrow before they get into the actual level.
-<img width="1000" height="600" alt="ScreenShot00000" src="https://github.com/user-attachments/assets/a423f0ce-e247-4dbc-b9e7-ca921ddc4f8b" />  
+<img width="1000" height="600" alt="ScreenShot00000" src="https://github.com/user-attachments/assets/a423f0ce-e247-4dbc-b9e7-ca921ddc4f8b" />
+<img width="2742" height="1222" alt="ScreenShot00026" src="https://github.com/user-attachments/assets/5c0834af-95b6-4346-b223-dfc58ef3b245" />  
 
 
 # Warehouse
