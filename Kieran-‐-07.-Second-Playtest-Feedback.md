@@ -1,5 +1,14 @@
-<img width="932" height="394" alt="image" src="https://github.com/user-attachments/assets/6983032d-c3a5-4acc-965c-61c5ab423911" />
-<img width="928" height="319" alt="image" src="https://github.com/user-attachments/assets/fad7ba4c-529f-45a6-ba7b-476af38c5b8a" />
+# Overall Rating
+I asked people to rate their overall enjoyment of the level out of 10, and got a 7.35 average score.
+<img width="932" height="394" alt="image" src="https://github.com/user-attachments/assets/6983032d-c3a5-4acc-965c-61c5ab423911" />  
+
+# Pacing 
+## Pacing Rating
+I asked people whether the pacing of the level fit with the stealth theme that I was going for, only three people didn't agree/strongly agree.
+<img width="928" height="319" alt="image" src="https://github.com/user-attachments/assets/fad7ba4c-529f-45a6-ba7b-476af38c5b8a" />  
+
+## Comments About Pacing
+People seemed to feel that the level was still too open as they could easily kill enemies from a far using the bow, and not have to really worry about stealth at all.
 <img width="1041" height="364" alt="image" src="https://github.com/user-attachments/assets/61168971-eb2c-4af7-96a7-398aaaee6ab2" />
 <img width="927" height="315" alt="image" src="https://github.com/user-attachments/assets/4237aae1-54b0-4621-95b4-d0e86e68e51f" />
 <img width="1332" height="859" alt="image" src="https://github.com/user-attachments/assets/65f972b2-62fa-471e-93bb-ca1c57cd75af" />
