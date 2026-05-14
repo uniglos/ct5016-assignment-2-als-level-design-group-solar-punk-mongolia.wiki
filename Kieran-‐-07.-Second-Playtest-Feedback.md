@@ -2,6 +2,7 @@
 I asked people to rate their overall enjoyment of the level out of 10, and got a 7.35 average score.
 <img width="932" height="394" alt="image" src="https://github.com/user-attachments/assets/6983032d-c3a5-4acc-965c-61c5ab423911" />  
 
+
 # Pacing 
 ## Pacing Rating
 I asked people whether the pacing of the level fit with the stealth theme that I was going for, only 3 people out of 17 didn't agree/strongly agree.
@@ -10,6 +11,7 @@ I asked people whether the pacing of the level fit with the stealth theme that I
 ## Comments About Pacing
 People seemed to feel that the level was still too open as they could easily kill enemies from a far using the bow, and not have to really worry about stealth at all.
 <img width="1041" height="364" alt="image" src="https://github.com/user-attachments/assets/61168971-eb2c-4af7-96a7-398aaaee6ab2" />  
+
 
 # Bow and Arrow
 ## Rating of Bow for Stealth
@@ -25,9 +27,11 @@ There were quite a few different comments about the bow, to summarise:
 * Arrows can just be spammed.
 <img width="1332" height="859" alt="image" src="https://github.com/user-attachments/assets/65f972b2-62fa-471e-93bb-ca1c57cd75af" />  
 
+
 # Theming Rating
-I asked people to rate the overall theme of the level out of 5, it got a 4.35 rating
+I asked people to rate the overall theme of the level out of 5, it got a 4.35 rating.
 <img width="915" height="285" alt="image" src="https://github.com/user-attachments/assets/67a4d86c-22d0-48b5-9977-a2f217f53d05" />  
+
 
 # Enemies
 ## Amount of Enemies
@@ -38,10 +42,19 @@ I asked people whether they thought there were enough enemies, out of 17, 12 sai
 I asked people for their comments about the placement of the enemies, to summarise, people still think that there should be more enemies, especially towards the end of the level as this would help to indicate the end of the level with the difficulty increase.
 <img width="930" height="369" alt="image" src="https://github.com/user-attachments/assets/a4e5f1b8-70ef-481d-b539-9585cc3ea541" />  
 
+
 # Direction and Goal of Level
 ## Clarity of Level Direction
 I asked people whether they thought the direction and goal of the level were clear enough, out of 17 people, 4 said no and 4 said maybe while the rest said yes.  
-<img width="933" height="328" alt="image" src="https://github.com/user-attachments/assets/00cd46fe-4f03-456c-877e-3c8a22325f9b" />
-<img width="1065" height="588" alt="image" src="https://github.com/user-attachments/assets/2556095e-a604-4f4e-b60b-6388057a3fe4" />
-<img width="1070" height="295" alt="image" src="https://github.com/user-attachments/assets/f42fac3c-da8a-45eb-9cf5-460fd05d90de" />
+<img width="933" height="328" alt="image" src="https://github.com/user-attachments/assets/00cd46fe-4f03-456c-877e-3c8a22325f9b" />  
+
+## Comments about Level Direction
+I asked people for their comments about the direction and goal of the level, to summarise, people still couldn't tell where my level ends and where Joey's level would start. They also believed that having no puzzles in the level was a "detriment".
+<img width="1065" height="588" alt="image" src="https://github.com/user-attachments/assets/2556095e-a604-4f4e-b60b-6388057a3fe4" />  
+
+# Additional Comments
+<img width="1070" height="295" alt="image" src="https://github.com/user-attachments/assets/f42fac3c-da8a-45eb-9cf5-460fd05d90de" />  
+
+
+# Changes to Consider
 
