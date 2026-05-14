@@ -16,26 +16,32 @@ They must then head to the console by jumping to the next truck and then going o
 
 
 # Outside Area
+This area features a mixture of the miners and the mafia enemies, all conversing at a set of tables. If the player hides behind the first generator, they will be able to overhear the enemies talking, which adds more story telling to the level and explains some of the backstory. The player can either hang back and shoot at the enemies from afar, or there is an alternative route which takes them under the coal truck and allows them to sneak past the enemies.
 <img width="1000" height="600" alt="ScreenShot00003" src="https://github.com/user-attachments/assets/d913d3b3-7b44-4a5a-a2ab-9dd64b73b444" />
 <img width="1000" height="600" alt="ScreenShot00004" src="https://github.com/user-attachments/assets/b2aff3b4-8675-41ab-bc7d-fa3b0cfb4afb" />  
 
 
 # Digger
+The digger is the second obstacle in the level, once again, the terrain prevents them from going around it, meaning they have to go through, there is one enemy outside the digger and two inside. There is also a health pick-up on top of the digger which the player can get.
 <img width="1000" height="600" alt="ScreenShot00005" src="https://github.com/user-attachments/assets/1b537b9b-c7c2-4c05-b7b2-45b60daf53a1" />
 <img width="1000" height="600" alt="ScreenShot00006" src="https://github.com/user-attachments/assets/5908c2d8-bc3c-4eb9-a4d3-225760e6a41c" />  
 
 
 # Excavator
 ## First Layer
+This is the first layer of the excavator, the suspended platforms go around the centre of the excavator. The bridge from the front side to the back is broken, making the players walk on the centre part. There is an alternative route on the left tread, which brings the player past the control room. The first enemy on this layer patrols back and forth across the platform he is on.
 <img width="1000" height="600" alt="ScreenShot00007" src="https://github.com/user-attachments/assets/31ca1c24-b13d-49cb-b5c3-07483af440d9" />
 <img width="1000" height="600" alt="ScreenShot00008" src="https://github.com/user-attachments/assets/59854156-648b-455e-b248-ede4a4d2b364" />  
 
 ## Control Room - First Floor
+This is the first floor of the control room, the player can use the walls and windows as cover to shoot the enemies, they can also climb through the windows to avoid some of the enemies. Just outside the exit are the stairs up to the next level of the excavator.
 <img width="1000" height="600" alt="ScreenShot00009" src="https://github.com/user-attachments/assets/1b436ae4-5e6f-42a1-ae4d-3671dc483196" />
 <img width="1000" height="600" alt="ScreenShot00010" src="https://github.com/user-attachments/assets/d583d29d-1efb-45ae-8872-0f95a33c280d" />
 <img width="1000" height="600" alt="ScreenShot00011" src="https://github.com/user-attachments/assets/77f1f20e-73e6-4df4-ae08-f8c35fe7ddb3" />  
 
 ## Control Room - Second Floor
+This is the second floor of the control room of the excavator, this section starts with a narrow corridor which brings the player out into an opening where there are two enemies. There is another diesel generator placed here which can be used by the player as cover. There are platforms which extend out from the floor which the player is forced onto by one of the walls.  
+When the player goes round the wall, there are another two enemies here, with no cover immediately available, meaning they will have to back track to avoid being shot by the enemies, as they prepare to shoot them with the bow.
 <img width="1000" height="600" alt="ScreenShot00012" src="https://github.com/user-attachments/assets/a266f7c8-a0ca-4d78-9d86-8c54f54cbdb2" />
 <img width="1000" height="600" alt="ScreenShot00013" src="https://github.com/user-attachments/assets/c7d2570b-c0c7-4953-8d60-d090f3ae0548" />
 <img width="1000" height="600" alt="ScreenShot00014" src="https://github.com/user-attachments/assets/e1b69add-1d52-4484-99c4-920737b802cc" />  
