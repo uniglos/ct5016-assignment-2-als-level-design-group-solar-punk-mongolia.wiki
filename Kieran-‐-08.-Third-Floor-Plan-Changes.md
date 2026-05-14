@@ -14,4 +14,5 @@ I also had a few points of feedback suggesting that a puzzle would help the paci
 <img width="959" height="1006" alt="image" src="https://github.com/user-attachments/assets/c4dd6b41-ccbb-4110-a6ba-0407790ef345" />  
 
 
-
+# Side View of Excavator
+<img width="1151" height="877" alt="image" src="https://github.com/user-attachments/assets/a370070b-5638-47bd-982b-06efd51c1f52" />
