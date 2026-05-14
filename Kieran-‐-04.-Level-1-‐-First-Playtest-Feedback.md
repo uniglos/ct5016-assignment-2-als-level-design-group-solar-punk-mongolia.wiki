@@ -1,5 +1,5 @@
 # Overall Rating
-I asked people to rate their enjoyment of the level out of 10, and got a 6.25 average score.  
+I asked people to rate their overall enjoyment of the level out of 10, and got a 6.25 average score.  
 <img width="931" height="393" alt="image" src="https://github.com/user-attachments/assets/b70f0ff0-671c-41d1-a2a4-e83247c1c312" />  
 
 # Pacing Rating
