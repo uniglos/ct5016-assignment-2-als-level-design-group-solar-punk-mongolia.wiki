@@ -4,13 +4,18 @@ I asked people to rate their overall enjoyment of the level out of 10, and got a
 
 # Pacing 
 ## Pacing Rating
-I asked people whether the pacing of the level fit with the stealth theme that I was going for, only three people didn't agree/strongly agree.
+I asked people whether the pacing of the level fit with the stealth theme that I was going for, only 3 people out of 17 didn't agree/strongly agree.
 <img width="928" height="319" alt="image" src="https://github.com/user-attachments/assets/fad7ba4c-529f-45a6-ba7b-476af38c5b8a" />  
 
 ## Comments About Pacing
 People seemed to feel that the level was still too open as they could easily kill enemies from a far using the bow, and not have to really worry about stealth at all.
-<img width="1041" height="364" alt="image" src="https://github.com/user-attachments/assets/61168971-eb2c-4af7-96a7-398aaaee6ab2" />
-<img width="927" height="315" alt="image" src="https://github.com/user-attachments/assets/4237aae1-54b0-4621-95b4-d0e86e68e51f" />
+<img width="1041" height="364" alt="image" src="https://github.com/user-attachments/assets/61168971-eb2c-4af7-96a7-398aaaee6ab2" />  
+
+# Bow and Arrow
+## I asked people whether they thought that the addition of the bow helped with the stealth aspect of the level, out of 17 people, 2 disagreed and 3 were neutral.
+<img width="927" height="315" alt="image" src="https://github.com/user-attachments/assets/4237aae1-54b0-4621-95b4-d0e86e68e51f" />  
+
+## Comments About Bow and Arrow
 <img width="1332" height="859" alt="image" src="https://github.com/user-attachments/assets/65f972b2-62fa-471e-93bb-ca1c57cd75af" />
 <img width="915" height="285" alt="image" src="https://github.com/user-attachments/assets/67a4d86c-22d0-48b5-9977-a2f217f53d05" />
 <img width="922" height="316" alt="image" src="https://github.com/user-attachments/assets/c172a8aa-bc64-454e-99e6-8c4adc471047" />
