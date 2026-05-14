@@ -27,9 +27,20 @@ There were quite a few different comments about the bow, to summarise:
 
 # Theming Rating
 I asked people to rate the overall theme of the level out of 5, it got a 4.35 rating
-<img width="915" height="285" alt="image" src="https://github.com/user-attachments/assets/67a4d86c-22d0-48b5-9977-a2f217f53d05" />
-<img width="922" height="316" alt="image" src="https://github.com/user-attachments/assets/c172a8aa-bc64-454e-99e6-8c4adc471047" />
-<img width="930" height="369" alt="image" src="https://github.com/user-attachments/assets/a4e5f1b8-70ef-481d-b539-9585cc3ea541" />
+<img width="915" height="285" alt="image" src="https://github.com/user-attachments/assets/67a4d86c-22d0-48b5-9977-a2f217f53d05" />  
+
+# Enemies
+## Amount of Enemies
+I asked people whether they thought there were enough enemies, out of 17, 12 said there were just enough and 5 said there weren't enough.
+<img width="922" height="316" alt="image" src="https://github.com/user-attachments/assets/c172a8aa-bc64-454e-99e6-8c4adc471047" />  
+
+## Placement of Enemies
+I asked people for their comments about the placement of the enemies, to summarise, people still think that there should be more enemies, especially towards the end of the level as this would help to indicate the end of the level with the difficulty increase.
+<img width="930" height="369" alt="image" src="https://github.com/user-attachments/assets/a4e5f1b8-70ef-481d-b539-9585cc3ea541" />  
+
+# Direction and Goal of Level
+## Clarity of Level Direction
+I asked people whether they thought the direction and goal of the level were clear enough, out of 17 people, 4 said no and 4 said maybe while the rest said yes.  
 <img width="933" height="328" alt="image" src="https://github.com/user-attachments/assets/00cd46fe-4f03-456c-877e-3c8a22325f9b" />
 <img width="1065" height="588" alt="image" src="https://github.com/user-attachments/assets/2556095e-a604-4f4e-b60b-6388057a3fe4" />
 <img width="1070" height="295" alt="image" src="https://github.com/user-attachments/assets/f42fac3c-da8a-45eb-9cf5-460fd05d90de" />
