@@ -12,7 +12,8 @@ People seemed to feel that the level was still too open as they could easily kil
 <img width="1041" height="364" alt="image" src="https://github.com/user-attachments/assets/61168971-eb2c-4af7-96a7-398aaaee6ab2" />  
 
 # Bow and Arrow
-## I asked people whether they thought that the addition of the bow helped with the stealth aspect of the level, out of 17 people, 2 disagreed and 3 were neutral.
+## Rating of Bow for Stealth
+I asked people whether they thought that the addition of the bow helped with the stealth aspect of the level, out of 17 people, 2 disagreed and 3 were neutral.
 <img width="927" height="315" alt="image" src="https://github.com/user-attachments/assets/4237aae1-54b0-4621-95b4-d0e86e68e51f" />  
 
 ## Comments About Bow and Arrow
