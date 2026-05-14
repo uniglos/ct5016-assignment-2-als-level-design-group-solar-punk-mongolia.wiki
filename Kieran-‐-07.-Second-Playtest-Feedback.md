@@ -57,4 +57,11 @@ I asked people for their comments about the direction and goal of the level, to 
 
 
 # Changes to Consider
-
+* Make the direction and also the end of the level more clear (cutscenes to show goal, and also end).
+* Make the start area more interesting and more enclosed to encourage stealth.
+* Add more enemies to the level to also encourage stealth.
+* Stop player being able to spam the bow (add a threshold they have to hold for).
+* Change it so that arrows can only kill one enemy.
+* Make arrows disappear after a certain amount of time so there aren't lots in the level.
+* Make the arrow's damage proportionate to the length of time the mouse button is held for.
+* Add more to the final excavator, to make the end of the level more tense and more interesting.
