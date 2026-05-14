@@ -7,5 +7,8 @@ This is the third iteration of the floor plan for the outside section of the lev
 <img width="961" height="1024" alt="image" src="https://github.com/user-attachments/assets/1597bfbf-f430-4658-b645-29298a04a6ce" />  
 
 ## First Floor
-<img width="959" height="1006" alt="image" src="https://github.com/user-attachments/assets/c4dd6b41-ccbb-4110-a6ba-0407790ef345" />
+<img width="959" height="1006" alt="image" src="https://github.com/user-attachments/assets/c4dd6b41-ccbb-4110-a6ba-0407790ef345" />  
+
+## Justification of Design
+From the playtests, I discovered that people thought that the starting area was too open and therefore boring, especially as the level is intended to be a stealth level but you can just pick off all of the enemies from afar. To combat this, I wanted to add a warehouse area that the player has to pass through before reaching the large excavator, this extends the length of the level but also helps the level match the tension graph that I made, as the tension will build at the start, and drop when they get through this area, before building up again as they get to the excavator.
 
