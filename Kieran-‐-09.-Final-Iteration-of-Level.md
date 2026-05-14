@@ -16,7 +16,7 @@ This is the first main area of the level, the player cannot go around the wareho
 # Outside Area
 <img width="1000" height="600" alt="ScreenShot00003" src="https://github.com/user-attachments/assets/d913d3b3-7b44-4a5a-a2ab-9dd64b73b444" />
 <img width="1000" height="600" alt="ScreenShot00004" src="https://github.com/user-attachments/assets/b2aff3b4-8675-41ab-bc7d-fa3b0cfb4afb" />  
-<img width="2000" height="1117" alt="ScreenShot00020" src="https://github.com/user-attachments/assets/a3b4dde2-5dbb-483c-a9a6-228fad82943a" />  
+<img width="1000" height="600" alt="ScreenShot00020" src="https://github.com/user-attachments/assets/a3b4dde2-5dbb-483c-a9a6-228fad82943a" />  
 
 
 # Digger
