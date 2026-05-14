@@ -50,4 +50,14 @@ The storage building exit is locked forcing the player to look for an alternativ
 
 ## Takedowns
 
-Because the takedowns used a line trace to detect if the player was targeting an enemy, it meant getting a takedown relied on the player to hit a precise, invisible shot impairing the stealth gameplay. To fix this, the line trace was changed to a box trace and enlarged, the box collider that the enemies had on their backs was also enlarged. After these changes the takedowns are more consistent, making fully stealth-based gameplay more viable.
+Because the takedowns used a line trace to detect if the player was targeting an enemy, it meant getting a takedown relied on the player to hit a precise, invisible shot impairing the stealth gameplay. To fix this, the line trace was changed to a box trace and enlarged, the box collider that the enemies had on their backs was also enlarged. The player's gun would also get holstered after a takedown, meaning they would have to pull it out again to shoot, which would add unnecessary delay in the player being able to react if caught - to fix this, the holster weapons node was broken. After these changes the takedowns are more consistent, making fully stealth-based gameplay more viable.
+
+<img width="1245" height="462" alt="image" src="https://github.com/user-attachments/assets/9638ebc2-7576-4330-a821-8444d56e5762" />
+<img width="1037" height="418" alt="image" src="https://github.com/user-attachments/assets/568276e4-0d0e-43af-9b4c-6dea0bd2b65f" />
+
+## Current state
+
+Going into playtest two, there are a few aspects of the level that haven't been finished. The yurt area that players were supposed to be able to go down is not ready and has had to be blocked off. No more work has been done on the house and sewer area and as well as this, the connection between the two areas has not been finished. So that feedback can still be received, the player start and pistol has been moved to the alleyway and the playtest participants can test the warehouse area.
+
+<img width="2094" height="774" alt="Screenshot 2026-05-14 171248" src="https://github.com/user-attachments/assets/b15fe0f8-c506-4901-9050-a6223352d87d" />
+<img width="2101" height="778" alt="Screenshot 2026-05-14 171635" src="https://github.com/user-attachments/assets/6255f8dd-b32e-4dc1-8aa8-c6a7ad157a7c" />
