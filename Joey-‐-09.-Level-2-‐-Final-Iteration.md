@@ -70,6 +70,28 @@ To highlight that the warehouse are was once not owned by the Chono's and make i
 <img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/d5792aa6-d8a9-4883-a911-67dc86102e8b" />
 <img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/7f840504-d6d1-4420-9719-327d9b11bd22" />
 
+## Improvements to Warehouse bay
+
+The warehouse bay has had improvements on its borders, as before there were many ways that players were able to escape the boundaries of the area. More vans have been added as a way to block off routes the player should not go down, whilst accentuating the theme. The street lights provide basic lighting whilst brighter lights are used to direct the player. The previous parkour has been replaced with set dressing that makes sense in the environment and yellow paint marks where the player should parkour to. The yellow paint initially was not visible enough in the darkness, but after adding a slight emissive to the paint, it became visible without looking like it glowed. The light from the inside of the van leads the player to an extra medkit and ammo for the pistol.
+
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/85288cfd-63c5-47b5-b18d-2e1b9f2e1e28" />
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/85cbc0e5-c28a-4909-a49c-e04c1cb1c614" />
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/da2cfc9f-f203-4520-b41f-753715fd6b1d" />
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/48be31bd-6345-4438-9a06-550bb75b1f44" />
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/6fd2ee19-6ad2-4c95-939f-677d63033d4a" />
+
+## Further environmental storytelling
+
+Along the roofs, the player will come across a damaged building, inside is a Galshar lying dead on the floor; nearby to the body, a pistol sits on a counter. Based on the fact that the body has not been moved and the Galshar graffiti has not been covered, the player can deduce that the Chono have not been here, leaving the player to assume the worst. The player can pick up ammo from the pistol. 
+
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/2398d4c2-b5d2-4456-8da1-7eddb87c5478" />
+
+## Rifle storage room
+
+There is a storage area nearby that has a rifle in it, guarded by two Chonos. The rifle is visible from the roof ways through the damaged second floor of the building, alternatively if a player went through the warehouse docks route, a large beam of light from a van entices them to the doorway of the building. The rifle is highlighted by torches. Galshar bodies line the conveyor belts, telling the player that this is where the Chono hid the bodies after the takeover.
+
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/c361c08b-9e9e-4220-adc5-9461494466a4" />
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/e6d031b7-a38b-4348-a64e-4f975e375d74" />
 
 ## Second level Player Character
 
