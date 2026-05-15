@@ -117,6 +117,15 @@ The alley has been extended to prevent the player from jumping to the other buil
 
 ## Collectibles
 
+Using photoshop, mock ups were developed of two newspaper pages. The first depicts an image of a Solarist with the caption "Increased Solarist presence in Ulaanbaatar's ger districts" and has Mongolian Cyrillic on it. The second has a date at the top and depicts an image of Galshar horses with the Caption "Galshar horse extinct, last of species dead" and also has Mongolian Cyrillic on it. These were intentionally made to deepen the environmental storytelling and to act as collectibles for the player to retrieve. By finding these clues, the player knows they're in Ulaanbaatar and in the ger districts. The player also knows when the story takes place, which is in the year 2314. The Galshar horse going extinct is likely due to environmental issues, as Mongolia faces a water drought, partially shown in level one by the long stretches of dirt where there should be steppes. The extinction of the Galshar horse also mirrors the rapid downfall of the Galshar gang, which is of course named after the horse. 
+
+To make these into collectibles, the PNGs were turned into materials and applied to a plane, in front of it another plane was placed with a translucent emissive material applied to it. This shine is used to separate it from the rest of the background. Using a trigger box to detect when the player is close enough, the game encourages the player to interact with it. Doing so destroys the components and applies a timed message to the screen telling the player they picked up Newspaper #52/53. By using such a large number, it makes the game feel bigger than it is and as if there is more to be found.
+
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/2c91015b-32b1-496c-b887-d56ea0e7207f" />
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/d28ea0ee-543e-4bf1-9a91-56522871c33a" />
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/81f1a547-6867-4055-bf70-c31593c05c96" />
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/5f1d5c83-ccaa-4e36-b28e-708b02fc7502" />
+
 
 
 ## Second level Player Character
