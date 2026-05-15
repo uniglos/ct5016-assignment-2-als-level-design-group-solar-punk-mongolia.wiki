@@ -95,10 +95,11 @@ There is a storage area nearby that has a rifle in it, guarded by two Chonos. Th
 
 ## Warehouse storage
 
-The warehouse storage area is highlighted to the player by large windows, huge lettering (which reads warehouse in Mongolian) and its size over the other buildings around it. Its also the centre of the players attention when they come out from the warehouse docks whether through the bay or roof. The cleaner whiter light also separates it from the gaudy yellow of the street lamps. The second floor of the rifle storage building connects to the warehouse, so that players that comes from the roof section have a way to access the warehouse stealthily. This direction is indicated to the player by a red light. The Galshar graffiti also helps to lead the player in that direction as the player is aware that those tags are from their faction.
+The warehouse storage area is highlighted to the player by large windows, huge lettering (which reads warehouse in Mongolian) and its size over the other buildings around it. Its also the centre of the players attention when they come out from the warehouse docks whether through the bay or roof. The cleaner whiter light also separates it from the gaudy yellow of the street lamps. The second floor of the rifle storage building connects to the warehouse, so that players that comes from the roof section have a way to access the warehouse stealthily. This direction is indicated to the player by a red light. The Galshar graffiti also helps to lead the player in that direction as the player is aware that those tags are from their faction. The inside has a few boxes added to it and graffiti to make it look more complete, but the moving blocks puzzle remains. The boxes also stop the moving boxes from hitting the wall and getting stuck.
 
 <img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/7f74235b-46f3-41ad-ae88-5692259c52e8" />
 <img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/2bac7643-dafe-4f9e-92e7-ebc5b3e46482" />
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/5a402c65-8aa5-4788-a112-014467c6654a" />
 
 ## Floating city
 
@@ -106,7 +107,15 @@ In the background of the level, the player can see a floating city in the distan
 
 <img width="1742" height="527" alt="image" src="https://github.com/user-attachments/assets/170f26e7-6448-4947-aa53-c901ea0a8d73" />
 
+## Alleyway outside warehouse storage
 
+The alley has been extended to prevent the player from jumping to the other buildings when they come out of the warehouse. Lighting has been used to keep the player moving toward the left, coming to a tunnel between buildings with low, dirty and desaturated lights. The large amounts of shadow in this area are uninviting, keeping the players on track and giving the area a tense ambience.
+
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/519eb3e0-4b0e-4601-a058-4b278433df37" />
+
+## Tunnel encounter
+
+## Collectibles
 
 
 ## Second level Player Character
@@ -122,3 +131,5 @@ The second level Player Character's colours were altered to try and resemble a s
 Previously there were no enemies guarding the Galshar headquarters, the area has been updated to give the player real reason to avoid trying to go straight through. Children of the enemy_guard blueprint were made to make a solarist enemy based on the design of the first level player character. Two other children were made to be captive or dead Galshar members. Mongolian flag decals were made to attach to the vans around the set, this makes the setting more obvious and highlights that the solarists are state owned. The area is set out to depict a scene where the Solarists have raided the Galshar's main hideout, rounded up and killed/detained the Galshar they've found. The area has barricades in front of it, so the player can get close enough to scope out the situation without getting caught. If the scene isn't enough to ward players away, the enemies armour is also strong enough to withstand multiple rounds to the head, showing the player the danger of the situation and forcing them to flee. The use of harsh spotlights makes the group imposing.
 
 <img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/3d5a4f47-fccf-4e91-9409-1c1d2a2ae41c" />
+
+## End of Level
