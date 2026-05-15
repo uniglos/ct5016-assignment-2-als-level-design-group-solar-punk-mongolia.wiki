@@ -138,3 +138,5 @@ Previously there were no enemies guarding the Galshar headquarters, the area has
 Following the Tunnel encounter, the player reaches a dumpster to get over a wall, mirroring the start of the level. After which they come across a damaged wall in the alley. Next to the hole, highlighted by a street lamp, is a Galshar graffiti tag telling them they're back in their territory. When the player climbs over the damaged wall, they are behind the Solarist cordon and the level ends - They have successfully infiltrated the headquarters.
 
 <img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/6bd85bb3-2250-4f54-923a-c5f144d00574" />
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/736d8334-e352-464f-b5d6-a7b71d46c649" />
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/2da5b5bd-1222-428c-84ec-59efcb58d39e" />
