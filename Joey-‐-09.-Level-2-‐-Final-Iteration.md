@@ -115,6 +115,14 @@ The alley has been extended to prevent the player from jumping to the other buil
 
 ## Tunnel encounter
 
+The tunnel is dim, making the scene tense. Chonos line the length of the tunnel, whilst others at the end load up a truck. The player here has the choice to get into a gunfight or use stealth takedowns. If the player gets into a gun fight in this area, the dim lighting was developed for the muzzle flash to bounce off the walls, shining light on the graffiti covered walls. This area was lit in this way purposefully to make the scene more cinematic and engaging for players who enjoy gunfights. Alternatively, on the left, an open door leads to the roof of the tunnel where the player has an opportunity to more easily stealth through using balconies. The open door is marked with an electrical sign and light that pours out from it. In case the players take a lot of damage or missed earlier health kits, extra health kits are available on both routes. The use of red lighting that was harsher and illuminated the area less was used to further fit the dangerous ambience of this area.
+
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/b0ab112a-66f3-4570-bbb2-5eb676714312" />
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/ffefb8cf-8fe3-4e2c-9b4e-174768c9df2d" />
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/4a0f745d-7dc3-443a-9900-94e5b3132717" />
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/a10ff6e5-8377-42d3-a6ed-ef4e61b796ce" />
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/09f87a95-c52e-4a8e-ae6d-dd9c78d50b6a" />
+
 ## Collectibles
 
 Using photoshop, mock ups were developed of two newspaper pages. The first depicts an image of a Solarist with the caption "Increased Solarist presence in Ulaanbaatar's ger districts" and has Mongolian Cyrillic on it. The second has a date at the top and depicts an image of Galshar horses with the Caption "Galshar horse extinct, last of species dead" and also has Mongolian Cyrillic on it. These were intentionally made to deepen the environmental storytelling and to act as collectibles for the player to retrieve. By finding these clues, the player knows they're in Ulaanbaatar and in the ger districts. The player also knows when the story takes place, which is in the year 2314. The Galshar horse going extinct is likely due to environmental issues, as Mongolia faces a water drought, partially shown in level one by the long stretches of dirt where there should be steppes. The extinction of the Galshar horse also mirrors the rapid downfall of the Galshar gang, which is of course named after the horse. 
@@ -126,8 +134,6 @@ To make these into collectibles, the PNGs were turned into materials and applied
 <img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/81f1a547-6867-4055-bf70-c31593c05c96" />
 <img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/5f1d5c83-ccaa-4e36-b28e-708b02fc7502" />
 
-
-
 ## Second level Player Character
 
 The second level Player Character's colours were altered to try and resemble a suit, which is going to be the Galshar uniform. A hat was made in maya resembling a traditional Mongolian hat called a Loovuuz, which was attached by the Helmet socket. These changes were made to give the player a more distinct look that could also be used as a uniform for other Galshar such as the enemies in the first level which would connect the character to them.
@@ -135,6 +141,12 @@ The second level Player Character's colours were altered to try and resemble a s
 <img width="1330" height="554" alt="image" src="https://github.com/user-attachments/assets/7b8c6075-770a-46d9-aa3f-57cc471c71ed" />
 <img width="827" height="412" alt="image" src="https://github.com/user-attachments/assets/b13e7e11-e7e3-4a8b-a404-767d048ecd57" />
 <img width="750" height="1000" alt="image" src="https://github.com/user-attachments/assets/b180551f-2684-465f-a57e-0538ebef4c9f" />
+
+## Enemy pathing
+
+Enemies were also given pathing to make sure that they could move around the map when chasing the player and pathways that have been timed to make sure areas are structured properly around being able to stealth.
+
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/f1c4ebc8-2430-4d33-8321-0abb2d53fcfa" />
 
 ## Solarist guards, Galshar members in custody
 
