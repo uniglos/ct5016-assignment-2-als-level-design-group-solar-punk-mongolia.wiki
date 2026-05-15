@@ -118,6 +118,7 @@ The alley has been extended to prevent the player from jumping to the other buil
 ## Collectibles
 
 
+
 ## Second level Player Character
 
 The second level Player Character's colours were altered to try and resemble a suit, which is going to be the Galshar uniform. A hat was made in maya resembling a traditional Mongolian hat called a Loovuuz, which was attached by the Helmet socket. These changes were made to give the player a more distinct look that could also be used as a uniform for other Galshar such as the enemies in the first level which would connect the character to them.
@@ -133,3 +134,5 @@ Previously there were no enemies guarding the Galshar headquarters, the area has
 <img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/3d5a4f47-fccf-4e91-9409-1c1d2a2ae41c" />
 
 ## End of Level
+
+Following the Tunnel encounter, the player reaches a dumpster to get over a wall, mirroring the start of the level. After which they come across a damaged wall in the alley. Next to the hole, highlighted by a street lamp, is a Galshar graffiti tag telling them they're back in their territory. When the player climbs over the damaged wall, they are behind the Solarist cordon and the level ends - They have successfully infiltrated the headquarters.
