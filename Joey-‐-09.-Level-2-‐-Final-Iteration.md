@@ -88,10 +88,26 @@ Along the roofs, the player will come across a damaged building, inside is a Gal
 
 ## Rifle storage room
 
-There is a storage area nearby that has a rifle in it, guarded by two Chonos. The rifle is visible from the roof ways through the damaged second floor of the building, alternatively if a player went through the warehouse docks route, a large beam of light from a van entices them to the doorway of the building. The rifle is highlighted by torches. Galshar bodies line the conveyor belts, telling the player that this is where the Chono hid the bodies after the takeover.
+There is a storage area nearby that has a rifle in it, guarded by two Chonos. The rifle is visible from the roof ways through the damaged second floor of the building, alternatively if a player went through the warehouse docks route, a large beam of light from a van entices them to the doorway of the building. The rifle is highlighted by torches. Galshar bodies line the conveyor belts, telling the player that this is where the Chono hid the bodies after the takeover. The rifle, the extra ammo from both routes and the health kit act to replenish the players kit and to also warn and prepare the player for a potentially larger fight coming soon.
 
 <img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/c361c08b-9e9e-4220-adc5-9461494466a4" />
 <img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/e6d031b7-a38b-4348-a64e-4f975e375d74" />
+
+## Warehouse storage
+
+The warehouse storage area is highlighted to the player by large windows, huge lettering (which reads warehouse in Mongolian) and its size over the other buildings around it. Its also the centre of the players attention when they come out from the warehouse docks whether through the bay or roof. The cleaner whiter light also separates it from the gaudy yellow of the street lamps. The second floor of the rifle storage building connects to the warehouse, so that players that comes from the roof section have a way to access the warehouse stealthily. This direction is indicated to the player by a red light. The Galshar graffiti also helps to lead the player in that direction as the player is aware that those tags are from their faction.
+
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/7f74235b-46f3-41ad-ae88-5692259c52e8" />
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/2bac7643-dafe-4f9e-92e7-ebc5b3e46482" />
+
+## Floating city
+
+In the background of the level, the player can see a floating city in the distance, this is the inner city of Ulaanbaatar where the rich reside and the solarists come from. A blue glow and the tall modern architecture separates the inner part of Ulaanbaatar from the rest of the tight and grounded city that the player explores.
+
+<img width="1742" height="527" alt="image" src="https://github.com/user-attachments/assets/170f26e7-6448-4947-aa53-c901ea0a8d73" />
+
+
+
 
 ## Second level Player Character
 
